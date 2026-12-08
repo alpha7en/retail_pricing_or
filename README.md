@@ -1,8 +1,8 @@
 # retail_pricing_or
 
-Replication package and Python library (`retail_pricing_or`) for *"Exact Persistence, Polyhedral Crossover, and Windowed Matheuristics for Multi-Period Retail Pricing with Signed Cross-Elasticities"* (P. Chuklanov, 2026).
+[![DOI](https://zenodo.org/badge/1488262065.svg)](https://doi.org/10.5281/zenodo.24971492)
 
-*(An archival Zenodo DOI will be added here upon the `v1.0.0` release.)*
+Replication package and Python library (`retail_pricing_or`) for *"Exact Persistence, Polyhedral Crossover, and Windowed Matheuristics for Multi-Period Retail Pricing with Signed Cross-Elasticities"* (P. Chuklanov, 2026).
 
 The repository implements the unary Domain-Wall (DW) formulation for multi-level, multi-period retail pricing under signed cross-product elasticities (cannibalization and halo), guarded floor-capacity Lagrangian `QPBO-P` persistence preprocessing (`0` errors across `246,973` certified binary fixings and `5,840` verification checks), sparse intra-SKU `Temporal RLT-1` lifting, single-threaded `HiGHS` pairwise simplotope (`OH-McC`, `Stair-0`, `Stair-1`) and `Clarabel` DW semidefinite (`SDP`, `SDP+TRI`, dual-valid `QCR`, `Eigen-OA`) relaxations, and context-preserving `CT`/`CT2D` Fix-and-Optimize and slack-free `Adaptive AL-Window` matheuristics with exact boundary transfer.
 
@@ -155,7 +155,7 @@ Please cite the accompanying paper:
 
 > P. Chuklanov, "Exact Persistence, Polyhedral Crossover, and Windowed Matheuristics for Multi-Period Retail Pricing with Signed Cross-Elasticities," 2026.
 
-For the software and derived data package itself, cite `retail_pricing_or` `1.0.0` (2026), available at `https://github.com/alpha7en/retail_pricing_or` (Zenodo archival DOI to be assigned upon release `v1.0.0`). Machine-readable citation metadata is provided in `CITATION.cff` and `.zenodo.json`.
+For the software and derived data package itself, cite `retail_pricing_or` `1.0.0` (2026), [doi:10.5281/zenodo.24971494](https://doi.org/10.5281/zenodo.24971494) (version `1.0.0`) or [doi:10.5281/zenodo.24971492](https://doi.org/10.5281/zenodo.24971492) (all versions), also available at `https://github.com/alpha7en/retail_pricing_or`. Machine-readable citation metadata is provided in `CITATION.cff` and `.zenodo.json`.
 
 ## License
 

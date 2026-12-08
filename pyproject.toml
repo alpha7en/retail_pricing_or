@@ -34,6 +34,7 @@ test = ["pytest>=8.0"]
 
 [project.urls]
 Repository = "https://github.com/alpha7en/retail_pricing_or"
+Archive = "https://doi.org/10.5281/zenodo.24971492"
 
 [tool.setuptools]
 packages = ["retail_pricing_or"]
