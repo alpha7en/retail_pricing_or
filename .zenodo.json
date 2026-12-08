@@ -2,7 +2,7 @@
   "title": "retail_pricing_or: exact persistence, polyhedral crossover, and windowed matheuristics for multi-period retail pricing with signed cross-elasticities",
   "version": "1.0.0",
   "upload_type": "software",
-  "license": "MIT",
+  "license": "mit",
   "creators": [
     {
       "name": "Chuklanov, Pavel"
