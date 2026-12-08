@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retail_pricing_or"
+version = "1.0.0"
+description = "Exact persistence, polyhedral crossover, and windowed matheuristics for multi-period retail pricing with signed cross-elasticities"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Pavel Chuklanov", email = "Chuklanov.pavel@gmail.com" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "highspy>=1.7",
+]
+
+[project.optional-dependencies]
+conic = ["cvxpy>=1.5", "clarabel>=0.9"]
+annealing = ["dimod>=0.12", "dwave-neal>=0.6"]
+figures = ["matplotlib>=3.8"]
+experiments = [
+    "cvxpy>=1.5",
+    "clarabel>=0.9",
+    "dimod>=0.12",
+    "dwave-neal>=0.6",
+    "minorminer>=0.2",
+    "matplotlib>=3.8",
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+]
+test = ["pytest>=8.0"]
+
+[project.urls]
+Repository = "https://github.com/alpha7en/retail_pricing_or"
+
+[tool.setuptools]
+packages = ["retail_pricing_or"]

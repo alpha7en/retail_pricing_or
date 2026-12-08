@@ -1,0 +1,24 @@
+{
+  "title": "retail_pricing_or: exact persistence, polyhedral crossover, and windowed matheuristics for multi-period retail pricing with signed cross-elasticities",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Chuklanov, Pavel"
+    }
+  ],
+  "description": "Python library (retail_pricing_or), analytical verification checks, derived numerical elasticity matrices, and benchmark outputs accompanying the paper \"Exact Persistence, Polyhedral Crossover, and Windowed Matheuristics for Multi-Period Retail Pricing with Signed Cross-Elasticities\". Source code is licensed under MIT; derived numerical matrices and benchmark run archives under data/ are licensed under CC BY-NC 4.0.",
+  "keywords": [
+    "retail pricing",
+    "binary quadratic programming",
+    "roof duality",
+    "QPBO persistence",
+    "Domain-Wall encoding",
+    "polyhedral relaxations",
+    "semidefinite programming",
+    "quadratic convex reformulation",
+    "fix-and-optimize matheuristics",
+    "operations research"
+  ]
+}

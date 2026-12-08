@@ -1,0 +1,30 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Copyright (c) 2026 Pavel Chuklanov
+
+The derived numerical elasticity matrices (`data/derived/dominicks_matrices.npz`)
+and empirical benchmark run outputs (`data/runs/`) in this directory are
+licensed under the Creative Commons Attribution-NonCommercial 4.0 International
+Public License (CC BY-NC 4.0).
+
+Summary of key terms (not a substitute for the full legal code):
+  - Attribution (BY): You must give appropriate credit to the author and paper,
+    provide a link to the license, and indicate if changes were made.
+  - NonCommercial (NC): You may not use this material for commercial purposes.
+  - No additional restrictions: You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license permits.
+
+Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Human-readable deed: https://creativecommons.org/licenses/by-nc/4.0/
+
+Rationale and upstream sources (see THIRD_PARTY.md for full provenance):
+  - The NonCommercial scope reflects upstream academic/non-commercial terms on
+    the Dominick's Finer Foods scanner data (James M. Kilts Center for
+    Marketing, University of Chicago Booth School of Business; and the
+    CC BY-NC 4.0 Canned Soup mirror) and dunnhumby "Breakfast at the Frat"
+    (dunnhumby Limited academic/non-commercial Source Files terms).
+  - Raw third-party POS scanner dumps and external benchmark archives are NOT
+    included or redistributed in `data/`. Users who wish to rebuild derived
+    matrices from raw files may retrieve upstream sources on demand into the
+    gitignored `data/raw/` directory using `experiments/fetch_data.py`, subject
+    to each upstream provider's terms of use.

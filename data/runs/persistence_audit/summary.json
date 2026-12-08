@@ -1,0 +1,185 @@
+{
+  "suite": "persistence_audit",
+  "description": "Zero-error persistence audit ledger for guarded Lagrangian QPBO-P (Theorem 1, Remark 2, Table 2, and Online Supplement Table S1), contrasted against unguarded naive Lagrangian probing.",
+  "protocol": {
+    "threads": 1,
+    "omp_num_threads": 1,
+    "tolerance_rule": "<= 1e-6 * (1 + |F*|)",
+    "floor_capacity_scaling": true,
+    "opposite_branch_probing": true
+  },
+  "metrics": {
+    "naive_baseline": {
+      "label": "Naive Lagrangian QPBO(lambda*)",
+      "scope": "Binary BQP (30 inst.; 19/30 failed; unguarded)",
+      "n_instances": 30,
+      "failed_instances": 19,
+      "certified_bits": 352,
+      "errors": 31,
+      "guard": "None (unguarded)"
+    },
+    "domain_blocks": [
+      {
+        "id": "single_period_binary_dw_multienc",
+        "label": "Single-period binary, DW+m, & multi-encoding",
+        "scope": "Binary BQP, DW+m, & 2-spin sweeps (+30 exact MILP pairs)",
+        "guard": "Floor cap., strict >"
+      },
+      {
+        "id": "empirical_dominicks_pos",
+        "label": "Empirical Dominick's POS panels",
+        "scope": "Beer, Soup, OJ, Tuna (OLS & OMP; card., m=5)",
+        "guard": "Floor cap., strict >"
+      },
+      {
+        "id": "multiperiod_nbb_dw_temporal_rlt1",
+        "label": "Multi-period NBB-DW & Temporal RLT-1",
+        "scope": "T in {4,8,12}, irregular POS ladders, stockpiling, 2D phase",
+        "guard": "<= 1e-6(1+|F*|)"
+      },
+      {
+        "id": "prewindow_stage1",
+        "label": "Pre-window Stage-1 reduction",
+        "scope": "Single-period M in {7..150} before windowed matheuristic",
+        "guard": "<= 1e-6(1+|F*|)"
+      }
+    ],
+    "suites": [
+      {
+        "id": "binary_and_dw_verification",
+        "domain": "single_period_binary_dw_multienc",
+        "label": "Binary & DW+m verification",
+        "scope": "30 binary + 40 DW+m (4 dual schemes; 190 runs)",
+        "certified_bits": 3606,
+        "checks": 70,
+        "runs": 190,
+        "guard": "Floor cap., strict >",
+        "errors": 0,
+        "breakdown": {
+          "binary_30inst_bits": 206,
+          "dw_40inst_subgrad_static_bits": 779,
+          "dw_40inst_subgrad_adaptive_bits": 815,
+          "dw_40inst_bundle_iter_qpboi_bits": 873,
+          "dw_40inst_bundle_iter_qpboi_tri_bits": 933
+        }
+      },
+      {
+        "id": "multiperiod_menu_cost_sweep",
+        "domain": "multiperiod_nbb_dw_temporal_rlt1",
+        "label": "Multi-period menu-cost sweep",
+        "scope": "T in {4,8}, Dominick's + synth. (Naive, NBB-DW)",
+        "certified_bits": 17309,
+        "checks": 232,
+        "guard": "Floor cap., strict >",
+        "errors": 0,
+        "breakdown": {
+          "exact_audit_bits": 1545,
+          "menu_sweep_bits": 15764
+        }
+      },
+      {
+        "id": "exact_milp_preprocessor_pairs",
+        "domain": "single_period_binary_dw_multienc",
+        "label": "Exact MILP preprocessor pairs",
+        "scope": "Multi-level K=8 (18) + sparse BQP (12)",
+        "certified_bits": 0,
+        "checks": 30,
+        "guard": "<= 1e-6(1+|F*|)",
+        "errors": 0,
+        "excluded_from_bit_sum": true,
+        "max_abs_delta_f": 2.84e-14,
+        "breakdown": {
+          "multilevel_k8_pairs": 18,
+          "sparse_bqp_pairs": 12
+        }
+      },
+      {
+        "id": "empirical_dominicks_pos_panels",
+        "domain": "empirical_dominicks_pos",
+        "label": "Four Dominick's POS panels",
+        "scope": "Beer, Soup, OJ, Tuna (OLS & OMP; card., m=5)",
+        "certified_bits": 453,
+        "checks": 14,
+        "guard": "Floor cap., strict >",
+        "errors": 0,
+        "auxiliary_ct10_bits": 16
+      },
+      {
+        "id": "temporal_rlt1_closure",
+        "domain": "multiperiod_nbb_dw_temporal_rlt1",
+        "label": "Temporal RLT-1 closure",
+        "scope": "72 calendars x 3 probings (monthly cap only)",
+        "certified_bits": 9372,
+        "checks": 216,
+        "guard": "<= 1e-6(1+|F*|)",
+        "errors": 0,
+        "breakdown": {
+          "naive_qpbo_p_bits": 1799,
+          "mccormick_lp_probe_bits": 2869,
+          "temporal_rlt1_probe_bits": 4704
+        }
+      },
+      {
+        "id": "temporal_rlt1_2d_phase_sweep",
+        "domain": "multiperiod_nbb_dw_temporal_rlt1",
+        "label": "Temporal RLT-1 2D phase sweep",
+        "scope": "eta_potts x lambda_menu grid (200 inst. x 3 probings)",
+        "certified_bits": 8992,
+        "checks": 600,
+        "guard": "<= 1e-6(1+|F*|)",
+        "errors": 0
+      },
+      {
+        "id": "spatiotemporal_2d_and_pos_grids",
+        "domain": "multiperiod_nbb_dw_temporal_rlt1",
+        "label": "2D spatiotemporal & POS grids",
+        "scope": "Dominick's 30x4 (6/8 proven, 1,979) + 5 POS grids (3,249)",
+        "certified_bits": 5228,
+        "checks": 36,
+        "guard": "<= 1e-6(1+|F*|)",
+        "errors": 0,
+        "breakdown": {
+          "dominicks_30x4_bits": 1979,
+          "nonuniform_pos_grids_bits": 3249
+        }
+      },
+      {
+        "id": "multi_encoding_phase_and_pos",
+        "domain": "single_period_binary_dw_multienc",
+        "label": "Multi-encoding phase & POS",
+        "scope": "DW/2-spin (m in {1..5}; 3,940) + exact BQP (82)",
+        "certified_bits": 103263,
+        "checks": 4022,
+        "guard": "<= 1e-6(1+|F*|)",
+        "errors": 0,
+        "auxiliary_binary_bqp_bits": 874,
+        "breakdown": {
+          "dw_twospin_heuristic_bits": 102069,
+          "dw_twospin_oracle_bits": 1194,
+          "dw_twospin_checks": 3940,
+          "exact_binary_bqp_checks": 82
+        }
+      },
+      {
+        "id": "extended_multiperiod_scaleup",
+        "domain": "multiperiod_nbb_dw_temporal_rlt1",
+        "label": "Extended multi-period scale-up",
+        "scope": "T in {4,8,12}, 4 POS cats., NBB-DW & Temp. RLT-1",
+        "certified_bits": 95515,
+        "checks": 576,
+        "guard": "<= 1e-6(1+|F*|)",
+        "errors": 0
+      },
+      {
+        "id": "prewindow_stage1_reduction",
+        "domain": "prewindow_stage1",
+        "label": "Pre-window Stage-1 reduction",
+        "scope": "Single-period M in {7..150} before windowed solver",
+        "certified_bits": 3235,
+        "checks": 44,
+        "guard": "<= 1e-6(1+|F*|)",
+        "errors": 0
+      }
+    ]
+  }
+}

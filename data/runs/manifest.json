@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "description": "SHA-256 integrity manifest for all shipped benchmark archives under data/runs/ and derived matrices under data/derived/.",
+  "n_files": 19,
+  "total_bytes": 5211937,
+  "files": {
+    "data/runs/MACHINE.md": {
+      "sha256": "cccd86697b88760f133e88ce1b002a7bb694f6a0393b5a9195b48ef5aa79cee1",
+      "bytes": 4065,
+      "suite": "runs"
+    },
+    "data/runs/empirical_pos/multicat_and_zenodo.json": {
+      "sha256": "06a5466a28e9781750b7bd3a08f85102a548d3b9e00afd300e1f38ab3a8671f0",
+      "bytes": 94302,
+      "suite": "empirical_pos"
+    },
+    "data/runs/empirical_pos/pos_structure.json": {
+      "sha256": "6100857673089651254627fa07375725c50989c952a5d7f961d5582eee53b0f6",
+      "bytes": 52684,
+      "suite": "empirical_pos"
+    },
+    "data/runs/multiperiod_rlt1/joint_model.json": {
+      "sha256": "d63db73d29ac85b738a052a6f4f5b744fe6ca605ee781c10a1f5e09999a30675",
+      "bytes": 70359,
+      "suite": "multiperiod_rlt1"
+    },
+    "data/runs/multiperiod_rlt1/nbb_and_rlt1_summary.json": {
+      "sha256": "191b849379b83cf80876e5ba54242388042653b40748a4770d176ef9ebf2f7e2",
+      "bytes": 251193,
+      "suite": "multiperiod_rlt1"
+    },
+    "data/runs/multiperiod_rlt1/rlt1_shields.json": {
+      "sha256": "22855d8efee9e60ea318a22367281e44ebb9a96439eda9c4185eb09baa63d3cc",
+      "bytes": 489856,
+      "suite": "multiperiod_rlt1"
+    },
+    "data/runs/persistence_audit/binary_bqp_anytime.jsonl": {
+      "sha256": "72d5ad327be45e21fe2ed2b0bf6ba154a5857f2e6824fb2c59e5751c949caa95",
+      "bytes": 788351,
+      "suite": "persistence_audit",
+      "records": 450
+    },
+    "data/runs/persistence_audit/lagrangian_qpbo.json": {
+      "sha256": "a885f4f27589cb16e4e1bb983e57772cea27d864a77565231af161d86633c892",
+      "bytes": 50366,
+      "suite": "persistence_audit"
+    },
+    "data/runs/persistence_audit/multi_encoding_bridge.jsonl": {
+      "sha256": "d45e1e3f5ff327b2c7315c663af4ac0b3c61ebf01e8ab6249cdc66c70ee4bd83",
+      "bytes": 1516272,
+      "suite": "persistence_audit",
+      "records": 1910
+    },
+    "data/runs/persistence_audit/summary.json": {
+      "sha256": "f241b4ce9797348777d69be63c53a62b38c7cc76f70291f62f49a92249803207",
+      "bytes": 6249,
+      "suite": "persistence_audit"
+    },
+    "data/runs/polyhedral_crossover/frontiers.json": {
+      "sha256": "245ce649150a49a3e52aa5419d7adca05226f017d5f8b898f1263baf1b2ea0f0",
+      "bytes": 289222,
+      "suite": "polyhedral_crossover"
+    },
+    "data/runs/polyhedral_crossover/k8_and_qcr_runs.jsonl": {
+      "sha256": "cf1021811d3556bd1e52507ab8eef54ae43a75fefb5df6040f368de6323d1dd0",
+      "bytes": 562471,
+      "suite": "polyhedral_crossover",
+      "records": 575
+    },
+    "data/runs/polyhedral_crossover/k8_and_qcr_summary.json": {
+      "sha256": "2e96828d67b222f90d151e6ae9e450e64de676b92830cd4a698559794c9c44e5",
+      "bytes": 73863,
+      "suite": "polyhedral_crossover"
+    },
+    "data/runs/polyhedral_crossover/rank_crossover_and_rlt1.json": {
+      "sha256": "41f5091e84e0be3517186df93a5eeaa83cdd7d16a5107da5fd97ef1979eb7e9f",
+      "bytes": 48674,
+      "suite": "polyhedral_crossover"
+    },
+    "data/runs/summary/track_summary.json": {
+      "sha256": "3dda6968fc1d46dbdf5874ac82f983912af3bcc932cf8c8f901a600406ca795c",
+      "bytes": 10698,
+      "suite": "summary"
+    },
+    "data/runs/windowed_tournament/anytime_and_ablation.json": {
+      "sha256": "01cda06a0965a3f447181072fba8dbc31e1dc0924e8536ca8c9cdce3b9fc5f18",
+      "bytes": 374654,
+      "suite": "windowed_tournament"
+    },
+    "data/runs/windowed_tournament/single_period_windows.json": {
+      "sha256": "23cfdd1ab73fa8103d2765d42fe74b6bd96191994922b0e53243ce67e4ebf7ec",
+      "bytes": 183641,
+      "suite": "windowed_tournament"
+    },
+    "data/runs/windowed_tournament/spatiotemporal_and_external.json": {
+      "sha256": "935b77ea83f18c80eda7dee7bfc2474a2612d09b3c5ec49adeba15896f6c484b",
+      "bytes": 188921,
+      "suite": "windowed_tournament"
+    },
+    "data/derived/dominicks_matrices.npz": {
+      "sha256": "049ba265c70f7badbbae1e4133939884ddc37b66cdf105e97f285ba3073634c3",
+      "bytes": 156096,
+      "suite": "derived"
+    }
+  }
+}

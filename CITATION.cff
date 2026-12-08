@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or the derived data files, please cite it as below."
+title: "retail_pricing_or: exact persistence, polyhedral crossover, and windowed matheuristics for multi-period retail pricing with signed cross-elasticities"
+version: 1.0.0
+# Archival Zenodo DOI will be added after tagging release v1.0.0.
+repository-code: "https://github.com/alpha7en/retail_pricing_or"
+date-released: 2026-12-08
+license: MIT
+authors:
+  - family-names: Chuklanov
+    given-names: Pavel
+    email: Chuklanov.pavel@gmail.com
+preferred-citation:
+  type: article
+  title: "Exact Persistence, Polyhedral Crossover, and Windowed Matheuristics for Multi-Period Retail Pricing with Signed Cross-Elasticities"
+  year: 2026
+  authors:
+    - family-names: Chuklanov
+      given-names: Pavel
